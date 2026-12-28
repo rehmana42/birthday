@@ -9,7 +9,7 @@ import BackgroundMusic from './Component/BackgroundMusic'
 const App = () => {
   return (
     <div>
-      <BackgroundMusic/>
+      {/* <BackgroundMusic/> */}
       <Hero/>
       <OurStory/>
       <ThingsOnlyWeUnderstand/>
