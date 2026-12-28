@@ -8,8 +8,8 @@ gsap.registerPlugin(ScrollTrigger);
 const photos = [
   { src: "/img3.jpeg", caption: "One for the memories ❤️", className: "photo-tall" },
   { src: "/img4.jpeg", caption: "The crazy moments 😂", className: "photo-small" },
-  { src: "/img5.jpg", caption: "Always a vibe ✨", className: "photo-small" },
-  { src: "/img6.jpg", caption: "Our kind of happiness", className: "photo-tall" },
+  { src: "/img5.jpeg", caption: "Always a vibe ✨", className: "photo-small" },
+  { src: "/img6.jpeg", caption: "Our kind of happiness", className: "photo-tall" },
 ];
 
 const wishes = [
